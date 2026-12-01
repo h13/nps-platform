@@ -10,5 +10,5 @@ permissions:
 
 jobs:
   publish:
-    uses: h13/.github/.github/workflows/publish-node.yml@ce4ca9e76b9b9d0d3f3a364e40b49f84dd1c1bd1 # main
+    uses: h13/.github/.github/workflows/publish-node.yml@d43cf0b8f70c16fe84e1f26c5851c12bf3252155 # main
     secrets: inherit
