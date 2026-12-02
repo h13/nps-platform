@@ -68,5 +68,5 @@ jobs:
         run: pnpm audit --audit-level=high
         continue-on-error: true
 
-      - name: actionlint
-        uses: raven-actions/actionlint@3d39aea434753780c3b3d4a1a31c854b4dbf49d7 # v2.2.0
+  actionlint:
+    uses: h13/.github/.github/workflows/ci-actionlint.yml@c807de1510e8d223f352555ddcbf6a1a78fe51eb # v3.1.0
